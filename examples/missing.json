@@ -1,0 +1,11 @@
+{
+  "target": {
+    "app": "sample", "version": "1.2.0", "build": "45",
+    "groups": ["alpha", "beta"]
+  },
+  "observed": {
+    "app": "sample", "version": "1.2.0", "build": "45",
+    "checkedAt": "2026-01-02T09:00:00Z", "processed": true,
+    "groups": [{"name": "alpha", "status": "testing"}]
+  }
+}

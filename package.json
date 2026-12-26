@@ -1,0 +1,12 @@
+{
+  "name": "@3backup/testflight-readiness",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:3backup/testflight-readiness",
+  "engines": { "node": ">=20" },
+  "bin": { "testflight-readiness": "./cli.js" },
+  "exports": "./index.js",
+  "files": ["cli.js", "index.js", "examples"],
+  "scripts": { "test": "node --test test.js" }
+}
